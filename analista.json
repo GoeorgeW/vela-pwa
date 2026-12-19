@@ -1,9 +1,9 @@
 {
  "version": "1.1",
- "t": 1797645574078,
+ "t": 1797647933502,
  "aviso": "Estimaciones estadísticas. No son garantía ni recomendación de inversión.",
  "contexto": {
-  "t": 1797645564813,
+  "t": 1797647923527,
   "fuente": "alternative.me (índice de miedo y codicia, automático). Sin noticias: ya no se buscan con IA.",
   "miedo_codicia": {
    "valor": 12,
@@ -16,10 +16,10 @@
  },
  "monedas": {
   "BTC": {
-   "precio": 47024.0,
-   "t_dato": 1797645480000,
+   "precio": 46936.4,
+   "t_dato": 1797647820000,
    "regimen": "alcista",
-   "ret72": 0.05444907367958418,
+   "ret72": 0.05402750931702083,
    "avisos": [],
    "predicciones": {
     "1M": {
@@ -184,48 +184,6 @@
       }
      ]
     },
-    "1H": {
-     "tf": "1H",
-     "t": 1797644333351,
-     "t_ini": 1797645600000,
-     "t_fin": 1797649200000,
-     "direccion": "lateral",
-     "prob": 0.2655,
-     "p_sube": 0.5241,
-     "objetivo": 47026.9,
-     "confirma": 47092.99,
-     "invalida": 46960.81,
-     "ref": 47026.9,
-     "visiones": {
-      "libro": 0.4974,
-      "tecnico": 0.4809,
-      "derivados": 0.4999,
-      "esceptico": 0.4999,
-      "alcista": 0.4999,
-      "bajista": 0.4745
-     },
-     "por_que": "Sin ventaja clara: la última vela cerró al alza (históricamente subió el 47 % de 5.541 veces); histograma MACD positivo (históricamente subió el 49 % de 4.379 veces). El libro de órdenes está equilibrado. Lo honesto es no apostar por una dirección.",
-     "senales": [
-      {
-       "senal": "ema20>ema50",
-       "p_sube": 0.4994819726481558,
-       "n": 9650,
-       "fiable": false
-      },
-      {
-       "senal": "macd>0",
-       "p_sube": 0.4873316594384844,
-       "n": 4379,
-       "fiable": true
-      },
-      {
-       "senal": "ultima_sube",
-       "p_sube": 0.4744723074147574,
-       "n": 5541,
-       "fiable": true
-      }
-     ]
-    },
     "4H": {
      "tf": "4H",
      "t": 1797637130376,
@@ -267,19 +225,85 @@
        "fiable": false
       }
      ]
+    },
+    "1H": {
+     "tf": "1H",
+     "t": 1797647933159,
+     "t_ini": 1797649200000,
+     "t_fin": 1797652800000,
+     "direccion": "lateral",
+     "prob": 0.2655,
+     "p_sube": 0.5227,
+     "objetivo": 46936.4,
+     "confirma": 47002.36,
+     "invalida": 46870.44,
+     "ref": 46936.4,
+     "visiones": {
+      "libro": 0.5133,
+      "tecnico": 0.4349,
+      "derivados": 0.4881,
+      "esceptico": 0.4999,
+      "alcista": 0.5133,
+      "bajista": 0.4349
+     },
+     "por_que": "Sin ventaja clara: tres velas seguidas al alza (históricamente subió el 45 % de 1.392 veces); cierre por encima de la banda de Bollinger superior (históricamente subió el 46 % de 1.041 veces); la última vela cerró al alza (históricamente subió el 47 % de 5.541 veces). El libro de órdenes está equilibrado. Lo honesto es no apostar por una dirección.",
+     "senales": [
+      {
+       "senal": "rsi>70",
+       "p_sube": 0.48630519843487985,
+       "n": 1787,
+       "fiable": false
+      },
+      {
+       "senal": "ema20>ema50",
+       "p_sube": 0.4994819726481558,
+       "n": 9650,
+       "fiable": false
+      },
+      {
+       "senal": "macd>0",
+       "p_sube": 0.4873316594384844,
+       "n": 4379,
+       "fiable": true
+      },
+      {
+       "senal": "ultima_sube",
+       "p_sube": 0.4744723074147574,
+       "n": 5541,
+       "fiable": true
+      },
+      {
+       "senal": "3_suben",
+       "p_sube": 0.4519368723098996,
+       "n": 1392,
+       "fiable": true
+      },
+      {
+       "senal": "sobre_banda",
+       "p_sube": 0.4554170661553212,
+       "n": 1041,
+       "fiable": true
+      },
+      {
+       "senal": "oi_sube_precio_sube",
+       "p_sube": 0.476233589859665,
+       "n": 2207,
+       "fiable": true
+      }
+     ]
     }
    },
    "tecnico": {
     "1H": {
      "indicadores": {
       "vela": "2026-12-19 01:00:00+00:00",
-      "cierre": 47024.0,
-      "rsi": 71.1939,
-      "ema20": 45569.5833,
-      "ema50": 45273.5267,
-      "macd_hist": 173.2423,
-      "bb_sup": 46783.2544,
-      "bb_inf": 43746.8456,
+      "cierre": 47005.2,
+      "rsi": 71.0578,
+      "ema20": 45567.7928,
+      "ema50": 45272.7895,
+      "macd_hist": 172.0426,
+      "bb_sup": 46777.7453,
+      "bb_inf": 43750.4747,
       "atr": 591.9095,
       "max20": 47273.2,
       "min20": 43806.0
@@ -499,60 +523,55 @@
    },
    "mapa": {
     "muestras": 1441,
-    "desde": 1797559140000,
-    "hasta": 1797645540000,
-    "lo": 43142.80858584677,
-    "hi": 48032.678980996265,
+    "desde": 1797561480000,
+    "hasta": 1797647880000,
+    "lo": 43170.09487093846,
+    "hi": 47943.19993457879,
     "arriba": [],
     "abajo": [
      {
-      "precio": 45579.00105125609,
-      "usd": 13614008.98917456,
-      "presencia": 0.5128383067314365
+      "precio": 44594.362503026125,
+      "usd": 14955220.197183099,
+      "presencia": 0.5419847328244275
      },
      {
-      "precio": 44677.591428876105,
-      "usd": 14532327.992822966,
-      "presencia": 0.5801526717557252
-     },
-     {
-      "precio": 44566.17598890385,
-      "usd": 15185120.788957056,
-      "presencia": 0.5655794587092297
+      "precio": 44483.15461648492,
+      "usd": 14083166.17287234,
+      "presencia": 0.5218598195697433
      }
     ]
    },
    "liquidaciones": {
     "desde": 1795037460000,
-    "hasta": 1797645480000,
-    "oi": 1449763763.0,
-    "oi_nuevo": 9473177237.0,
+    "hasta": 1797647820000,
+    "oi": 1461808699.0,
+    "oi_nuevo": 9486336257.0,
     "largos": [
      {
-      "precio": 43525.68467980264,
-      "usd": 164660490.40000007
+      "precio": 43661.824624385714,
+      "usd": 186554401.60000005
      },
      {
-      "precio": 43309.13898487825,
-      "usd": 171215407.7
+      "precio": 43228.459319705675,
+      "usd": 182076466.79999998
      },
      {
-      "precio": 43093.67063171966,
-      "usd": 195610081.1
+      "precio": 43013.3923579161,
+      "usd": 188167865.49999997
      }
     ],
     "cortos": [
      {
-      "precio": 48573.45214511787,
-      "usd": 76587426.9
+      "precio": 48482.9657039833,
+      "usd": 65703172.3
      },
      {
-      "precio": 52608.50473626357,
-      "usd": 52425805.9
+      "precio": 61597.08242466993,
+      "usd": 53023004.800000004
      },
      {
-      "precio": 65192.34660277486,
-      "usd": 56429875.199999996
+      "precio": 64425.04015243279,
+      "usd": 58547868.5
      }
     ]
    },
@@ -563,8 +582,8 @@
      "p_sube_mas": 0.2505854800936768,
      "p_cae_mas": 0.24824355971896955,
      "rango80": [
-      45416.929027791244,
-      48908.46797563298
+      45332.322805801734,
+      48817.357440700485
      ]
     },
     "1S": {
@@ -573,8 +592,8 @@
      "p_sube_mas": 0.30952380952380953,
      "p_cae_mas": 0.19047619047619047,
      "rango80": [
-      42853.12173215728,
-      52547.99009775938
+      42773.29157173415,
+      52450.099575205706
      ]
     },
     "1M": {
@@ -583,17 +602,17 @@
      "p_sube_mas": 0.0,
      "p_cae_mas": 0.4,
      "rango80": [
-      32957.54838579387,
-      45267.4111052679
+      32896.152476500836,
+      45183.08341700613
      ]
     }
    },
    "rendimiento": {
     "1H": {
-     "n": 705,
-     "acierto": 0.23404255319148937,
-     "brier": 0.25081763399999996,
-     "brier_persist": 0.2506615302553191
+     "n": 706,
+     "acierto": 0.23371104815864022,
+     "brier": 0.25078235419263456,
+     "brier_persist": 0.250692292407932
     },
     "4H": {
      "n": 176,
@@ -616,10 +635,10 @@
    }
   },
   "ETH": {
-   "precio": 1562.99,
-   "t_dato": 1797645480000,
+   "precio": 1567.5,
+   "t_dato": 1797647820000,
    "regimen": "alcista",
-   "ret72": 0.12454222996064424,
+   "ret72": 0.12329033232845754,
    "avisos": [],
    "predicciones": {
     "1M": {
@@ -760,60 +779,6 @@
       }
      ]
     },
-    "1H": {
-     "tf": "1H",
-     "t": 1797644333766,
-     "t_ini": 1797645600000,
-     "t_fin": 1797649200000,
-     "direccion": "lateral",
-     "prob": 0.2756,
-     "p_sube": 0.5259,
-     "objetivo": 1559.6,
-     "confirma": 1562.51,
-     "invalida": 1556.69,
-     "ref": 1559.6,
-     "visiones": {
-      "libro": 0.5113,
-      "tecnico": 0.4783,
-      "derivados": 0.4983,
-      "esceptico": 0.4983,
-      "alcista": 0.5113,
-      "bajista": 0.4739
-     },
-     "por_que": "Sin ventaja clara: la última vela cerró al alza (históricamente subió el 47 % de 7.582 veces); histograma MACD positivo (históricamente subió el 48 % de 6.394 veces). El libro de órdenes está equilibrado. Lo honesto es no apostar por una dirección.",
-     "senales": [
-      {
-       "senal": "rsi>70",
-       "p_sube": 0.48278722521775197,
-       "n": 2409,
-       "fiable": false
-      },
-      {
-       "senal": "ema20>ema50",
-       "p_sube": 0.49740698985343856,
-       "n": 13303,
-       "fiable": false
-      },
-      {
-       "senal": "macd>0",
-       "p_sube": 0.482801751094434,
-       "n": 6394,
-       "fiable": true
-      },
-      {
-       "senal": "ultima_sube",
-       "p_sube": 0.47389240506329117,
-       "n": 7582,
-       "fiable": true
-      },
-      {
-       "senal": "cuentas_cortas",
-       "p_sube": 0.4904376012965964,
-       "n": 3083,
-       "fiable": false
-      }
-     ]
-    },
     "4H": {
      "tf": "4H",
      "t": 1797637131101,
@@ -867,19 +832,73 @@
        "fiable": true
       }
      ]
+    },
+    "1H": {
+     "tf": "1H",
+     "t": 1797647933488,
+     "t_ini": 1797649200000,
+     "t_fin": 1797652800000,
+     "direccion": "lateral",
+     "prob": 0.2756,
+     "p_sube": 0.5276,
+     "objetivo": 1567.5,
+     "confirma": 1570.42,
+     "invalida": 1564.58,
+     "ref": 1567.5,
+     "visiones": {
+      "libro": 0.5034,
+      "tecnico": 0.4783,
+      "derivados": 0.4983,
+      "esceptico": 0.4983,
+      "alcista": 0.5034,
+      "bajista": 0.4739
+     },
+     "por_que": "Sin ventaja clara: la última vela cerró al alza (históricamente subió el 47 % de 7.582 veces); histograma MACD positivo (históricamente subió el 48 % de 6.394 veces). El libro de órdenes está equilibrado. Lo honesto es no apostar por una dirección.",
+     "senales": [
+      {
+       "senal": "rsi>70",
+       "p_sube": 0.48278722521775197,
+       "n": 2409,
+       "fiable": false
+      },
+      {
+       "senal": "ema20>ema50",
+       "p_sube": 0.49740698985343856,
+       "n": 13303,
+       "fiable": false
+      },
+      {
+       "senal": "macd>0",
+       "p_sube": 0.482801751094434,
+       "n": 6394,
+       "fiable": true
+      },
+      {
+       "senal": "ultima_sube",
+       "p_sube": 0.47389240506329117,
+       "n": 7582,
+       "fiable": true
+      },
+      {
+       "senal": "cuentas_cortas",
+       "p_sube": 0.4904376012965964,
+       "n": 3083,
+       "fiable": false
+      }
+     ]
     }
    },
    "tecnico": {
     "1H": {
      "indicadores": {
       "vela": "2026-12-19 01:00:00+00:00",
-      "cierre": 1562.99,
-      "rsi": 76.402,
-      "ema20": 1493.225,
-      "ema50": 1459.5101,
-      "macd_hist": 7.5399,
-      "bb_sup": 1566.7271,
-      "bb_inf": 1390.7799,
+      "cierre": 1561.25,
+      "rsi": 76.1495,
+      "ema20": 1493.0593,
+      "ema50": 1459.4419,
+      "macd_hist": 7.4289,
+      "bb_sup": 1566.2921,
+      "bb_inf": 1391.0409,
       "atr": 24.2527,
       "max20": 1573.74,
       "min20": 1418.55
@@ -1092,60 +1111,60 @@
    },
    "mapa": {
     "muestras": 1441,
-    "desde": 1797559140000,
-    "hasta": 1797645540000,
-    "lo": 1360.7333773325583,
-    "hi": 1624.6660655554047,
+    "desde": 1797561480000,
+    "hasta": 1797647880000,
+    "lo": 1361.2566252739575,
+    "hi": 1625.290804529567,
     "arriba": [],
     "abajo": [
      {
-      "precio": 1492.4340381929458,
-      "usd": 10102692.030428769,
-      "presencia": 0.501734906315059
+      "precio": 1434.537857005895,
+      "usd": 14374240.696670776,
+      "presencia": 0.5628036086051353
      },
      {
-      "precio": 1430.4104147506498,
-      "usd": 15235701.47368421,
-      "presencia": 0.5669673837612769
+      "precio": 1430.9604558662293,
+      "usd": 15358422.107554417,
+      "presencia": 0.5419847328244275
      },
      {
-      "precio": 1426.8433064844387,
-      "usd": 16325049.108343711,
-      "presencia": 0.5572519083969466
+      "precio": 1427.3919759264134,
+      "usd": 16235995.056994818,
+      "presencia": 0.5357390700902152
      }
     ]
    },
    "liquidaciones": {
     "desde": 1795037460000,
-    "hasta": 1797645480000,
-    "oi": 1128008902.0,
-    "oi_nuevo": 6468337140.0,
+    "hasta": 1797647820000,
+    "oi": 1134164393.0,
+    "oi_nuevo": 6475809963.0,
     "largos": [
      {
-      "precio": 1535.942590695314,
-      "usd": 115011387.3
+      "precio": 1540.3745455280614,
+      "usd": 116896288.89999999
      },
      {
-      "precio": 1505.6039180045614,
-      "usd": 130295207.00000001
+      "precio": 1502.4361499956758,
+      "usd": 154887933.26
      },
      {
-      "precio": 1498.1133512483198,
-      "usd": 120988504.96
+      "precio": 1415.1526321880328,
+      "usd": 108931133.78999995
      }
     ],
     "cortos": [
      {
-      "precio": 1598.466273201698,
-      "usd": 54298591.14999992
+      "precio": 1603.0786398144976,
+      "usd": 58224787.0
      },
      {
-      "precio": 1731.2527067924555,
-      "usd": 43080212.8
+      "precio": 1727.610177124266,
+      "usd": 56240216.099999994
      },
      {
-      "precio": 1757.3515577539397,
-      "usd": 53545902.500000015
+      "precio": 1753.654116495686,
+      "usd": 47197620.4
      }
     ]
    },
@@ -1156,8 +1175,8 @@
      "p_sube_mas": 0.23195876288659795,
      "p_cae_mas": 0.26804123711340205,
      "rango80": [
-      1494.181718218114,
-      1636.906032540926
+      1498.493172257592,
+      1641.6293168912798
      ]
     },
     "1S": {
@@ -1166,8 +1185,8 @@
      "p_sube_mas": 0.2898550724637681,
      "p_cae_mas": 0.2028985507246377,
      "rango80": [
-      1403.9582177200052,
-      1826.3702472222703
+      1408.009332290103,
+      1831.6402296373674
      ]
     },
     "1M": {
@@ -1176,17 +1195,17 @@
      "p_sube_mas": 0.07142857142857142,
      "p_cae_mas": 0.42857142857142855,
      "rango80": [
-      1113.9206855140444,
-      1750.712782095885
+      1117.1348982036127,
+      1755.7644552654206
      ]
     }
    },
    "rendimiento": {
     "1H": {
-     "n": 705,
-     "acierto": 0.2553191489361702,
-     "brier": 0.24997728887943263,
-     "brier_persist": 0.2501099711489361
+     "n": 706,
+     "acierto": 0.254957507082153,
+     "brier": 0.24997266225212464,
+     "brier_persist": 0.2500730064447592
     },
     "4H": {
      "n": 176,
